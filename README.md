@@ -1,5 +1,7 @@
 # MifKismetReconstructor
 
+[![CCgather: #9 worldwide, December 2026](https://img.shields.io/badge/CCgather-%239%20worldwide%20%C2%B7%20Dec%202026-7C4DEB?style=flat-square&labelColor=1a1038)](https://ccgather.com/leaderboard?u=mifsopo1)
+
 **Rebuild editable Blueprint graphs from cooked Kismet bytecode.**
 
 MifKismetReconstructor is an editor-only Unreal Engine 5.3 plugin that takes a **cooked** Blueprint — one shipped in a game, with no editor graphs left in it — and reconstructs its logic back into real, editable K2 nodes. Make an **editable child** or an **uncooked copy** of a cooked Blueprint and actually *see* the events, function calls, delegates, and latent (Delay/Timeline) flow again, instead of empty signature-only stubs.
